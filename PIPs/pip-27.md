@@ -134,7 +134,7 @@ All are set by the DAO. Only the DAO changes roles or resumes the bridge; the ap
 - **New PCE.** `distribute` is permanently disabled. `closeDistribution` remains closed; votes and `permit` are preserved. Total supply changes through Manager-only `mint` and `burn`.
 - **PIP-23.** PIP-23 counted the Polygon PCE as a test issuance. This PIP does not change the PIP-23 distribution. Polygon PCE becomes new PCE only through the bridge, one to one. `closeDistribution()` (PIP-23) closes only `distribute`; bridge minting continues after it.
 - **Additional issuance (PIP-26, draft).** PIP-26 mints new PCE through `distribute` and MUST complete before this upgrade and `closeDistribution()`. The two proposals are therefore execution-order dependent. Supply counted for PIP-26 SHOULD state that bridged supply is separate.
-- **ARIGATO CREATION carryover (draft, number not yet assigned).** The carryover changes how much community-token value is created on Polygon. PCE redeemed from that value can reach Ethereum through this bridge without a bridge rate limit. This proposal does not change the algorithm or guarantee redemption beyond deposited PCE reserves.
+- **ARIGATO CREATION carryover (PIP-24, draft).** The carryover changes how much community-token value is created on Polygon. PCE redeemed from that value can reach Ethereum through this bridge without a bridge rate limit. This proposal does not change the algorithm or guarantee redemption beyond deposited PCE reserves.
 - **Governance relay.** `GovernanceSender` and `GovernanceReceiver` are unchanged. NTT uses its own contracts and emitter.
 
 ### Test Cases

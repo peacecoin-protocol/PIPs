@@ -134,7 +134,7 @@ Polygon PCE のアップグレードでは、owner 専用の `mint(address,uint2
 - **新PCE。** `distribute` は恒久無効化する。`closeDistribution` の閉鎖状態を維持し、投票と `permit` は保持する。総供給量はManager専用の `mint` と `burn` で変わる。
 - **PIP-23。** PIP-23 は Polygon PCE をテスト発行として扱った。この PIP は PIP-23 の配布を変えない。Polygon PCE はブリッジを通じてだけ、1対1で新PCEになる。`closeDistribution()`（PIP-23）が閉じるのは `distribute` だけであり、その後もブリッジの発行は続く。
 - **追加発行（PIP-26、ドラフト）。** PIP-26は `distribute` で新PCEを発行する。本アップグレードと `closeDistribution()` より先に完了しなければならない（MUST）。したがって両提案の実行順序には依存関係がある。PIP-26で示す供給量では、ブリッジ由来の供給を別に扱うことを明記するべきである（SHOULD）。
-- **ARIGATO CREATION の繰り越し（ドラフト、番号未割当）。** 繰り越しは、Polygon で生まれるコミュニティトークンの価値の量を変える。その価値から償還したPCEは、このブリッジを通じてレート制限なしに Ethereum へ移せる。本提案はアルゴリズムを変更せず、預け入れ済みPCEを超える償還も保証しない。
+- **ARIGATO CREATION の繰り越し（PIP-24、ドラフト）。** 繰り越しは、Polygon で生まれるコミュニティトークンの価値の量を変える。その価値から償還したPCEは、このブリッジを通じてレート制限なしに Ethereum へ移せる。本提案はアルゴリズムを変更せず、預け入れ済みPCEを超える償還も保証しない。
 - **ガバナンス中継。** `GovernanceSender` と `GovernanceReceiver` は変えない。NTT は独自のコントラクトと emitter を使う。
 
 ### Test Cases（テストケース）
